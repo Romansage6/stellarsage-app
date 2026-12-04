@@ -1,0 +1,52 @@
+:root {
+  --bg: #f6f7f9;
+  --card: #ffffff;
+  --ink: #16191f;
+  --muted: #5b6472;
+  --line: #e2e5ea;
+  --accent: #2f4fd8;
+  --accent-ink: #ffffff;
+  --ok: #1d7a46;
+  --err: #b42318;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 40rem; margin: 0 auto; padding: 2rem 1rem 4rem; display: grid; gap: 1rem; }
+h1 { margin: 0; font-size: 1.6rem; }
+h2 { margin: 0 0 .5rem; font-size: 1.05rem; }
+.sub, .muted { color: var(--muted); margin: .25rem 0 .75rem; }
+
+.panel { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 1.25rem; }
+[hidden] { display: none !important; }
+
+button, input { font: inherit; }
+button.primary {
+  background: var(--accent); color: var(--accent-ink); border: 0; border-radius: 8px;
+  padding: .6rem 1.1rem; cursor: pointer;
+}
+button.primary:disabled { opacity: .5; cursor: not-allowed; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 3px solid #9db0ff; outline-offset: 2px; }
+
+label { display: block; font-weight: 600; margin-bottom: .35rem; }
+input[type="text"] {
+  width: 100%; padding: .6rem .7rem; border: 1px solid var(--line); border-radius: 8px; margin-bottom: .75rem;
+}
+
+.question { font-size: 1.15rem; margin: 0 0 .75rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+.bar { height: 6px; background: var(--line); border-radius: 3px; overflow: hidden; }
+#question-bar { height: 100%; width: 100%; background: var(--accent); transform-origin: left; }
+
+.ok { color: var(--ok); }
+.err { color: var(--err); }
+code { overflow-wrap: anywhere; }
+
+#log { list-style: none; margin: 0; padding: 0; max-height: 18rem; overflow: auto; font-size: .9rem; }
+#log li { padding: .35rem 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+#log li:first-child { border-top: 0; }
+#log time { color: var(--muted); font-variant-numeric: tabular-nums; margin-right: .5rem; }
+
+@media (prefers-reduced-motion: reduce) { #question-bar { transition: none; } }

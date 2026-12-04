@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>StellarSage — Worker</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>StellarSage</h1>
+        <p class="sub">Answer questions, get paid in USDC on Stellar testnet.</p>
+      </header>
+
+      <section id="wallet-panel" class="panel" aria-labelledby="wallet-h">
+        <h2 id="wallet-h">Wallet</h2>
+        <p id="wallet-status" class="muted">Not connected.</p>
+        <button id="connect-btn" type="button" class="primary">Connect wallet</button>
+      </section>
+
+      <section id="onboard-panel" class="panel" aria-labelledby="onboard-h" hidden>
+        <h2 id="onboard-h">Onboard (sponsored, free, no XLM needed)</h2>
+        <p class="muted">Your account needs a USDC trustline. We sponsor the account and trustline; you only sign.</p>
+        <button id="onboard-btn" type="button" class="primary">Onboard</button>
+        <p id="onboard-result" role="status"></p>
+      </section>
+
+      <section id="online-panel" class="panel" aria-labelledby="online-h" hidden>
+        <h2 id="online-h">Availability</h2>
+        <p id="online-status" class="muted">Offline.</p>
+        <button id="online-btn" type="button" class="primary" aria-pressed="false">Go online</button>
+      </section>
+
+      <section id="question-panel" class="panel" aria-labelledby="question-h" aria-live="polite" hidden>
+        <h2 id="question-h">Question</h2>
+        <p id="question-text" class="question"></p>
+        <div class="bar" aria-hidden="true"><div id="question-bar"></div></div>
+        <p id="question-timer" class="muted"></p>
+        <form id="answer-form">
+          <label for="answer-input">Your answer</label>
+          <input id="answer-input" type="text" autocomplete="off" required />
+          <button id="answer-btn" type="submit" class="primary">Submit</button>
+        </form>
+        <p id="answer-result" role="status"></p>
+      </section>
+
+      <section class="panel" aria-labelledby="log-h">
+        <h2 id="log-h">History</h2>
+        <ol id="log" aria-live="polite"></ol>
+      </section>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
