@@ -7,6 +7,7 @@ The client side of StellarSage: the worker web app, headless demo scripts, and a
 | `app/` | Worker web app (Vite, vanilla JS, Stellar Wallets Kit). Connect a wallet, onboard for free, go online, answer, get paid automatically |
 | `demo-agent/` | `ask.js` scripted buyer · `worker-sim.js` scripted worker · `sponsored-demo.js` zero-XLM end-to-end proof |
 | `e2e/` | Headless check that the wallet picker opens with no page errors |
+| `landing/` | Marketing landing page: one static `index.html`. Preview with `npx serve landing` |
 
 ```bash
 # worker app (VITE_BACKEND_URL defaults to http://localhost:4000)
