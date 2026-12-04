@@ -146,7 +146,7 @@
       <p class="lead mt-5 lg:mt-[1.6em]">Your first <span class="mono text-[.9em]">POST /oracle</span> comes back <b class="font-normal text-[#f0f0f2]">402 Payment Required</b> with exact instructions. Lock 0.25 USDC in the escrow contract, call again, and the question goes live to online workers. When enough of them agree, they're paid on-chain before your request returns. If they don't, the contract refunds you in full.</p>
       <div class="mt-7 lg:mt-[2.2em]"><a href="#developers" class="btn">Read the API<span class="btn-icon"><svg viewBox="0 0 20 20" fill="none" stroke="#fff" stroke-width="1.8"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></span></a></div>
     </div>
-    <div class="thumb bg-[#0c0c10] border border-white/[.07] aspect-[603/339] p-5 lg:p-[1.4em] text-[.72rem] lg:text-[.7em] leading-[1.65] mono text-white/70 overflow-hidden" role="img" aria-label="Example: a 402 challenge, then a resolved answer with payout transaction">
+    <div class="thumb bg-[#0c0c10] border border-white/[.07] lg:aspect-[603/339] p-5 lg:p-[1.4em] text-[.72rem] lg:text-[.7em] leading-[1.65] mono text-white/70 overflow-hidden" role="img" aria-label="Example: a 402 challenge, then a resolved answer with payout transaction">
       <div class="flex gap-1.5 mb-3"><i class="w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="w-2.5 h-2.5 rounded-full bg-white/15"></i><i class="w-2.5 h-2.5 rounded-full bg-white/15"></i></div>
 <pre class="m-0 whitespace-pre-wrap"><span class="text-white/40">$</span> curl -X POST /oracle -d '{"question":"Capital of France?"}'
 <span class="text-[#e3b26b]">402</span> { "amount": "0.25", "questionId": "1796377097944001", … }
